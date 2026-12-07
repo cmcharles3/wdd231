@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Request a Service or Fleet Quote | SA Office &amp; IT Hub</title>
+  <meta name="description" content="Request a Managed Print Service SLA, outright purchase quote, or bulk OEM toner pricing for your office in Southern Africa.">
+  <meta name="author" content="Charles Chiparo">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <meta property="og:title" content="Request a Service or Fleet Quote | SA Office &amp; IT Hub">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="Submit your monthly print volume and preferred device model for a tailored Southern African SLA quote.">
+  <meta property="og:image" content="https://cmcharles3.github.io/wdd231/finalproject/images/og-preview.webp">
+  <meta property="og:url" content="https://cmcharles3.github.io/wdd231/finalproject/service.html">
+
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/larger.css" media="(min-width: 768px)">
+  <script type="module" src="scripts/main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <img src="favicon.svg" alt="" width="36" height="36">
+        <span>SA Office &amp; IT Hub</span>
+      </a>
+      <button type="button" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        &#9776;
+      </button>
+      <nav id="primary-nav" aria-label="Main Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="catalog.html">Equipment &amp; Toner</a></li>
+          <li><a href="service.html" class="active" aria-current="page">Service Quote</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <h1>Managed Print &amp; Equipment Quote</h1>
+      <p>Complete the specification form below to receive indicative ZAR rental, outright purchase, or toner SLA pricing.</p>
+    </section>
+
+    <section class="form-wrapper">
+      <form action="thankyou.html" method="get" class="quote-form">
+        <fieldset>
+          <legend>Contact &amp; Organization Details</legend>
+
+          <label for="fullname">Full Name *
+            <input type="text" id="fullname" name="fullname" required autocomplete="name">
+          </label>
+
+          <label for="email">Work Email *
+            <input type="email" id="email" name="email" required autocomplete="email" placeholder="name@company.co.za">
+          </label>
+
+          <label for="phone">Contact Number *
+            <input type="tel" id="phone" name="phone" required autocomplete="tel" placeholder="+27 82 000 0000">
+          </label>
+
+          <label for="company">Company / Institution Name *
+            <input type="text" id="company" name="company" required autocomplete="organization">
+          </label>
+
+          <label for="region">Region / Province *
+            <select id="region" name="region" required>
+              <option value="" disabled selected>Select your location</option>
+              <option value="Gauteng">Gauteng (JHB / PTA)</option>
+              <option value="Western Cape">Western Cape</option>
+              <option value="KwaZulu-Natal">KwaZulu-Natal</option>
+              <option value="Eastern Cape">Eastern Cape</option>
+              <option value="Free State / Central">Free State / Central SA</option>
+              <option value="SADC Cross-Border">SADC Cross-Border</option>
+            </select>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Fleet &amp; Volume Requirements</legend>
+
+          <label for="model">Preferred Printer / Copier Model
+            <input type="text" id="model" name="model" placeholder="e.g., Kyocera TASKalfa 2554ci">
+          </label>
+
+          <label for="acquisition">Acquisition Preference *
+            <select id="acquisition" name="acquisition" required>
+              <option value="36-Month Managed Rental + SLA">36-Month Managed Rental + SLA</option>
+              <option value="60-Month Enterprise Lease">60-Month Enterprise Lease</option>
+              <option value="Outright Cash Purchase">Outright Cash Purchase</option>
+              <option value="OEM Toner Supply Only">OEM Toner Supply Only</option>
+            </select>
+          </label>
+
+          <label for="volume">Estimated Monthly Page Volume *
+            <select id="volume" name="volume" required>
+              <option value="Under 3,000 pages">Under 3,000 pages / month</option>
+              <option value="3,000 - 15,000 pages">3,000 – 15,000 pages / month</option>
+              <option value="15,000 - 40,000 pages">15,000 – 40,000 pages / month</option>
+              <option value="40,000+ pages">40,000+ pages / month</option>
+            </select>
+          </label>
+
+          <label for="notes">Additional Network or Finishing Notes
+            <textarea id="notes" name="notes" rows="4" placeholder="Staple finisher, extra paper trays, uniFLOW/PaperCut integration..."></textarea>
+          </label>
+        </fieldset>
+
+        <button type="submit" class="btn-primary submit-btn">Submit Quote Request</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>&copy; <span id="current-year"></span> Southern Africa Office &amp; IT Equipment Hub &bull; WDD 231 Project</p>
+      <ul class="footer-links">
+        <li><a href="attributions.html">Attributions</a></li>
+        <li><a href="https://www.youtube.com/" target="_blank" rel="noopener">Project Video Demo</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Equipment &amp; Toner Catalog | SA Office &amp; IT Hub</title>
+  <meta name="description" content="Filter 16+ commercial printers and copiers by brand, format, and saved shortlist. View OEM toner codes, PPM speeds, and full technical specs.">
+  <meta name="author" content="Your Name">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <meta property="og:title" content="Equipment &amp; Toner Catalog | SA Office &amp; IT Hub">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="Interactive commercial printer and OEM toner compatibility finder.">
+  <meta property="og:image" content="https://yourusername.github.io/wdd231/finalproject/images/og-preview.webp">
+  <meta property="og:url" content="https://yourusername.github.io/wdd231/finalproject/catalog.html">
+
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/larger.css" media="(min-width: 768px)">
+  <script type="module" src="scripts/main.js"></script>
+  <script type="module" src="scripts/catalog.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <img src="favicon.svg" alt="" width="36" height="36">
+        <span>SA Office &amp; IT Hub</span>
+      </a>
+      <button type="button" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        &#9776;
+      </button>
+      <nav id="primary-nav" aria-label="Main Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="catalog.html" class="active" aria-current="page">Equipment &amp; Toner</a></li>
+          <li><a href="service.html">Service Quote</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <h1>Commercial Equipment &amp; Toner Finder</h1>
+      <p>Filter by manufacturer or paper format, shortlist models for comparison, and open full technical specifications.</p>
+    </section>
+
+    <section class="filter-bar" aria-label="Filter equipment">
+      <div class="filter-group">
+        <label for="brand-filter">Manufacturer</label>
+        <select id="brand-filter">
+          <option value="all">All Brands</option>
+          <option value="Kyocera">Kyocera</option>
+          <option value="Canon">Canon</option>
+          <option value="HP">HP</option>
+          <option value="Ricoh">Ricoh</option>
+          <option value="Konica Minolta">Konica Minolta</option>
+          <option value="Sharp">Sharp</option>
+          <option value="Brother">Brother</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="type-filter">Device Class</label>
+        <select id="type-filter">
+          <option value="all">All Classes</option>
+          <option value="A4 Mono MFP">A4 Mono MFP</option>
+          <option value="A4 Mono Laser">A4 Mono Laser</option>
+          <option value="A4 Colour MFP">A4 Colour MFP</option>
+          <option value="A3 Mono MFP">A3 Mono MFP</option>
+          <option value="A3 Colour MFP">A3 Colour MFP</option>
+        </select>
+      </div>
+
+      <label class="checkbox-filter">
+        <input type="checkbox" id="shortlist-only">
+        <span>Show Shortlisted Only</span>
+      </label>
+    </section>
+
+    <section aria-label="Equipment results">
+      <div id="equipment-grid" class="card-grid" aria-live="polite">
+        <p>Loading equipment database...</p>
+      </div>
+    </section>
+
+    <dialog id="spec-modal" aria-labelledby="modal-title">
+      <div id="modal-content"></div>
+    </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>&copy; <span id="current-year"></span> Southern Africa Office &amp; IT Equipment Hub &bull; WDD 231 Project</p>
+      <ul class="footer-links">
+        <li><a href="attributions.html">Attributions</a></li>
+        <li><a href="https://www.youtube.com/" target="_blank" rel="noopener">Project Video Demo</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

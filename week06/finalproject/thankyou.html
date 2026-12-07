@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quote Request Received | SA Office &amp; IT Hub</title>
+  <meta name="description" content="Confirmation summary of your commercial printer and managed print service quote request.">
+  <meta name="author" content="Charles Chiparo">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/larger.css" media="(min-width: 768px)">
+  <script type="module" src="scripts/main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <img src="favicon.svg" alt="" width="36" height="36">
+        <span>SA Office &amp; IT Hub</span>
+      </a>
+      <button type="button" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        &#9776;
+      </button>
+      <nav id="primary-nav" aria-label="Main Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="catalog.html">Equipment &amp; Toner</a></li>
+          <li><a href="service.html">Service Quote</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <h1>Quote Specification Logged</h1>
+      <p>Thank you. Below is a record of the technical inquiry parameters submitted.</p>
+    </section>
+
+    <section class="summary-card" aria-live="polite">
+      <h2>Submission Summary</h2>
+      <dl id="submission-details" class="spec-list"></dl>
+      <a href="catalog.html" class="btn-primary">Return to Equipment Catalog</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>&copy; <span id="current-year"></span> Southern Africa Office &amp; IT Equipment Hub &bull; WDD 231 Project</p>
+      <ul class="footer-links">
+        <li><a href="attributions.html">Attributions</a></li>
+        <li><a href="https://www.youtube.com/" target="_blank" rel="noopener">Project Video Demo</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
